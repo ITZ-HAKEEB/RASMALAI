@@ -59,7 +59,7 @@
     }
   },
   "stack": "container",
-  "repository": "https://github.com/ITZ-HAKEEB/VAMPIREV2",
+  "repository": "https://github.com/ITZ-HAKEEB/RASMALAI",
   "formation": {
     "worker": {
       "quantity": 1
