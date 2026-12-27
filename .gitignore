@@ -15,3 +15,4 @@ cookies.txt
 *.pyc
 venv/
 .venv/
+Anon_backup.tar.gz
