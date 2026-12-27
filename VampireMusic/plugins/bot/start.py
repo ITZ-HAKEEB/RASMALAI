@@ -38,7 +38,7 @@ async def start_pm(client, message: Message, _):
         print(f"Start reaction failed: {ex}")
     try:
         start_sticker = await message.reply_sticker(
-            "CAACAgUAAxkBAAESaOFrMMD6FAHH0jPYJGH7N01O8g3N-wACbx0AAkAtOVUfZJtxGWT7Jz0E"
+            "CAACAgUAAxkBAAESaOZrMMRozmwPMjPbZDmk4PrPiPFytAACjAkAArIJGVUWyBghZ-dV-z0E"
         )
         await asyncio.sleep(3)
         await start_sticker.delete()
