@@ -1,4 +1,5 @@
 from strings.cards import render_card
+import asyncio
 import time
 
 from pyrogram import filters
@@ -31,6 +32,18 @@ from strings import get_string
 @LanguageStart
 async def start_pm(client, message: Message, _):
     await add_served_user(message.from_user.id)
+    try:
+        await message.react("❤️")
+    except Exception as ex:
+        print(f"Start reaction failed: {ex}")
+    try:
+        start_sticker = await message.reply_sticker(
+            "CAACAgUAAxkBAAESaOFrMMD6FAHH0jPYJGH7N01O8g3N-wACbx0AAkAtOVUfZJtxGWT7Jz0E"
+        )
+        await asyncio.sleep(3)
+        await start_sticker.delete()
+    except Exception as ex:
+        print(f"Start sticker failed: {ex}")
     if len(message.text.split()) > 1:
         name = message.text.split(None, 1)[1]
         if name[0:4] == "help":
